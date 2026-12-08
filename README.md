@@ -12,4 +12,4 @@ Python · FastAPI · SQLAlchemy · PostgreSQL · JavaScript · HTML/CSS · pytes
 
 ---
 
-Aberta a oportunidades como desenvolvedora. [Me chama no LinkedIn!](https://www.linkedin.com/in/SEU-PERFIL)
+Aberta a oportunidades como desenvolvedora. [Me chama no LinkedIn!](https://www.linkedin.com/in/j%C3%BAlia-marques26)
