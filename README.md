@@ -1,16 +1,15 @@
-## Hi there 👋
+# Julia Marques · Desenvolvedora de Software
 
-<!--
-**juliaalmeidamarques227-crypto/juliaalmeidamarques227-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gosto de criar software que resolve problemas reais de pessoas e empresas, do entendimento da necessidade até o sistema funcionando em produção. Meu primeiro projeto é um exemplo: num escritório de contabilidade, as demandas da equipe se perdiam entre WhatsApp, e-mail e papel. Criei um painel web que hoje organiza o trabalho de todo o escritório, do computador de cada pessoa até a TV na parede.
 
-Here are some ideas to get you started:
+### Projeto em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Painel de Demandas](https://github.com/juliaalmeidamarques227-crypto/painel-demandas)**: sistema web para um escritório de contabilidade, com quadro de tarefas por colaborador, modo TV para a parede do escritório e chat da equipe. Em uso real no escritório.
+
+### Tecnologias
+
+Python · FastAPI · SQLAlchemy · PostgreSQL · JavaScript · HTML/CSS · pytest · Git · Render
+
+---
+
+Aberta a oportunidades como desenvolvedora. [Me chama no LinkedIn!](https://www.linkedin.com/in/SEU-PERFIL)
